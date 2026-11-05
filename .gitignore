@@ -1,3 +1,7 @@
 config.yaml
 .claude/
 *.tar.gz
+# Живые креды — репо публичный, не коммитить
+clash-mac-egoduh.yaml
+shadowrocket.conf
+qr-*.png
