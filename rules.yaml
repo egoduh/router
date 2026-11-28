@@ -332,6 +332,8 @@ payload:
   - DOMAIN-SUFFIX,zoomgov.com
 
   # ======= Dev Tools =======
+  # DevExpress — blocked from RU
+  - DOMAIN-SUFFIX,devexpress.com
   - DOMAIN-SUFFIX,jetbrains.com
   - DOMAIN-SUFFIX,jetbrains.net
   - DOMAIN-SUFFIX,jetbrains.ai
